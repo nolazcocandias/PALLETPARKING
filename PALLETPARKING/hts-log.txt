@@ -1,0 +1,21 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 18 Nov 2025 11:10:26 at https://palletparking.cl/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%u%I0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "es, en, *" https://palletparking.cl/ -O1 "C:\Users\nocan\Desktop\pp\PALLETPARKING" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:14:32	Error: 	"Gone" (410) at link https://js.hs-scripts.com/47948274.js?integration=WordPress&ver=11.3.21 (from https://palletparking.cl/)
+11:15:03	Warning: 	Retry after error -2 (Receive Time Out) at link https://palletparking.cl/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg (from https://palletparking.cl/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=6.4.0)
+11:15:03	Warning: 	Retry after error -4 (No data (connection closed)) at link https://palletparking.cl/?p=188 (from https://palletparking.cl/pallet-parking-se-expande-a-mexico/)
+11:15:03	Warning: 	Retry after error -4 (No data (connection closed)) at link https://palletparking.cl/wp-content/uploads/elementor/css/post-177.css?ver=1763443579 (from https://palletparking.cl/t21-mexio-pallet-parking/)
+11:15:03	Warning: 	Moved Permanently for https://palletparking.cl/?p=177
+11:15:03	Warning: 	File has moved from https://palletparking.cl/?p=177 to https://palletparking.cl/t21-mexio-pallet-parking/
+11:15:03	Warning: 	Moved Permanently for https://palletparking.cl/?p=1
+11:15:03	Warning: 	File has moved from https://palletparking.cl/?p=1 to https://palletparking.cl/economia-colaborativa-bodegaje/
+11:15:11	Warning: 	Moved Permanently for https://palletparking.cl/?p=188
+11:15:11	Warning: 	File has moved from https://palletparking.cl/?p=188 to https://palletparking.cl/pallet-parking-se-expande-a-mexico/
+
+HTTrack Website Copier/3.49-2 mirror complete in 4 minutes 46 seconds : 222 links scanned, 214 files written (21105144 bytes overall) [18658700 bytes received at 65240 bytes/sec], 3373728 bytes transferred using HTTP compression in 91 files, ratio 23%, 3.8 requests per connection
+(1 errors, 9 warnings, 0 messages)
